@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(to bottom, #f7c6b5, #c4002f);
+}
+
+/* Title */
+.title {
+    margin-top: 30px;
+    font-size: 36px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Subtitle */
+.subtitle {
+    width: 80%;
+    margin: 10px ;
+    font-size: 16px;
+    color: #ec0707;
+}
+
+/* Container */
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    
+}
+
+/* Card */
+.card {
+    background: #f8b8a8;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    border: 2px solid #333;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+/* Card headings */
+.card h3 {
+    text-decoration: underline;
+}
+
+.card h2 {
+    margin: 10px 0;
+}
+
+/* Button */
+button {
+    width: 60%;
+    margin-top: 15px important ;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #c4002f;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #900022;
+}
